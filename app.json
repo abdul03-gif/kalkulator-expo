@@ -23,6 +23,12 @@
     },
     "plugins": [
       "expo-status-bar"
-    ]
+    ],
+    "owner": "raju02s-team",
+    "extra": {
+      "eas": {
+        "projectId": "fd6166c4-ae58-400d-94b5-18ea8596dd23"
+      }
+    }
   }
 }
